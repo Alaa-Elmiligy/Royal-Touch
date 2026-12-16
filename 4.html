@@ -1,0 +1,450 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>معرض الصور — Royal Touch</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'gold-accent': '#B89550',
+        'light-primary': '#26170C',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#3D2B1F',
+        'light-on-primary-container': '#F6EFED',
+        'light-secondary': '#775A1A',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FDD589',
+        'light-on-secondary-container': '#412D00',
+        'light-tertiary': '#0C1D1F',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#213234',
+        'light-on-tertiary-container': '#E1F4F7',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F5',
+        'light-on-background': '#1D1B1A',
+        'light-surface': '#FFF8F5',
+        'light-surface-dim': '#DFD9D6',
+        'light-surface-bright': '#FFF8F5',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F9F2F0',
+        'light-surface-container': '#F3ECEA',
+        'light-surface-container-high': '#EEE7E4',
+        'light-surface-container-highest': '#E8E1DF',
+        'light-on-surface': '#1D1B1A',
+        'light-surface-variant': '#EFDFD7',
+        'light-on-surface-variant': '#4F453F',
+        'light-outline': '#81756E',
+        'light-outline-variant': '#D2C4BC',
+        'light-inverse-surface': '#33302E',
+        'light-inverse-on-surface': '#F6EFED',
+        'light-inverse-primary': '#DEC1AF',
+        'dark-primary': '#DEC1AF',
+        'dark-on-primary': '#3F2C20',
+        'dark-primary-container': '#3D2B1F',
+        'dark-on-primary-container': '#FBDDCA',
+        'dark-secondary': '#E8C177',
+        'dark-on-secondary': '#412D00',
+        'dark-secondary-container': '#5F4504',
+        'dark-on-secondary-container': '#FFEFD6',
+        'dark-tertiary': '#B7CACC',
+        'dark-on-tertiary': '#223335',
+        'dark-tertiary-container': '#213234',
+        'dark-on-tertiary-container': '#D3E6E8',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#151312',
+        'dark-on-background': '#E8E1DF',
+        'dark-surface': '#151312',
+        'dark-surface-dim': '#151312',
+        'dark-surface-bright': '#3C3837',
+        'dark-surface-container-lowest': '#100E0D',
+        'dark-surface-container-low': '#1D1B1A',
+        'dark-surface-container': '#221F1E',
+        'dark-surface-container-high': '#2C2928',
+        'dark-surface-container-highest': '#373433',
+        'dark-on-surface': '#E8E1DF',
+        'dark-surface-variant': '#4F453F',
+        'dark-on-surface-variant': '#D2C4BC',
+        'dark-outline': '#9B8E87',
+        'dark-outline-variant': '#4F453F',
+        'dark-inverse-surface': '#E8E1DF',
+        'dark-inverse-on-surface': '#33302E',
+        'dark-inverse-primary': '#705A4C',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cairo"', 'sans-serif'],
+        'headline': ['"Cairo"', 'sans-serif'],
+        'title': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'body': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'label': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '62px', letterSpacing: '0px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '44px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '48px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['26px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700&amp;family=IBM+Plex+Sans+Arabic:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Sticky Header & Primary Navigation -->
+    <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-page-margin md:px-12 h-20 flex items-center justify-between gap-gutter-md">
+        <a href="#home" class="flex items-center gap-gutter-sm shrink-0">
+          <div class="w-10 h-10 rounded bg-light-primary text-light-on-primary flex items-center justify-center">
+            <span class="font-headline text-headline-sm text-gold-accent">R</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-md text-light-on-surface leading-none" dir="ltr">Royal Touch</span>
+            <span class="font-label text-label-sm text-light-on-surface-variant mt-gutter-xs">معرض الأثاث — الرياض</span>
+          </div>
+        </a>
+
+        <nav aria-label="التنقل الرئيسي" class="hidden xl:flex items-center gap-gutter-lg">
+          <a href="#home" class="font-label text-label-md text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-md">الرئيسية</a>
+          <a href="#about" class="font-label text-label-md text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-md">من نحن</a>
+          <a href="#products" class="font-label text-label-md text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-md">منتجاتنا</a>
+          <a href="#services" class="font-label text-label-md text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-md">خدماتنا</a>
+          <a href="#gallery" class="font-label text-label-lg text-light-primary border-b-2 border-gold-accent pb-1" data-design-text-token="label-lg">معرض الصور</a>
+          <a href="#offers" class="font-label text-label-md text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-md">العروض والمميزات</a>
+          <a href="#faq" class="font-label text-label-md text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-md">الأسئلة الشائعة</a>
+          <a href="#contact" class="font-label text-label-md text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-md">تواصل معنا</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <a href="#contact" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="hidden sm:inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-2.5 rounded bg-light-secondary text-light-on-secondary font-label text-label-lg transition-opacity duration-state-change ease-state-change hover:opacity-90">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+            <span data-design-text-token="label-lg">تواصل عبر واتساب</span>
+          </a>
+          <button id="mobile-menu-btn" type="button" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="فتح قائمة التنقل" aria-expanded="false" class="xl:hidden inline-flex items-center justify-center w-11 h-11 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-menu" hidden class="xl:hidden bg-light-surface-container-low border-t border-light-outline-variant px-page-margin py-gutter-lg">
+        <nav aria-label="قائمة الجوال" class="flex flex-col gap-gutter-md">
+          <a href="#home" class="font-label text-label-md text-light-on-surface-variant">الرئيسية</a>
+          <a href="#about" class="font-label text-label-md text-light-on-surface-variant">من نحن</a>
+          <a href="#products" class="font-label text-label-md text-light-on-surface-variant">منتجاتنا</a>
+          <a href="#services" class="font-label text-label-md text-light-on-surface-variant">خدماتنا</a>
+          <a href="#gallery" class="font-label text-label-lg text-light-primary">معرض الصور</a>
+          <a href="#offers" class="font-label text-label-md text-light-on-surface-variant">العروض والمميزات</a>
+          <a href="#faq" class="font-label text-label-md text-light-on-surface-variant">الأسئلة الشائعة</a>
+          <a href="#contact" class="font-label text-label-md text-light-on-surface-variant">تواصل معنا</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="gallery" class="flex-1">
+
+      <!-- Page Header + Category Filters -->
+      <section class="max-w-7xl mx-auto px-page-margin md:px-12 pt-12 pb-8">
+        <div class="flex flex-col gap-gutter-md max-w-3xl mb-8">
+          <span class="font-label text-label-md text-light-secondary" data-design-text-token="label-md">صالة العرض والمنتجات</span>
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance">معرض الصور</h1>
+          <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty">لقطات مختارة من صالة العرض وفئات الأثاث. اضغط على أي صورة لعرضها بحجم أكبر والتنقل بين الصور.</p>
+        </div>
+
+        <!-- Filter Pills -->
+        <div class="flex flex-wrap items-center gap-gutter-sm" role="group" aria-label="تصنيف الصور">
+          <button type="button" data-filter="all" class="filter-btn px-gutter-md py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-md">الكل</button>
+          <button type="button" data-filter="showroom" class="filter-btn px-gutter-md py-2 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-label text-label-md hover:border-gold-accent">صالة العرض</button>
+          <button type="button" data-filter="living" class="filter-btn px-gutter-md py-2 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-label text-label-md hover:border-gold-accent">المعيشة والمجالس</button>
+          <button type="button" data-filter="dining" class="filter-btn px-gutter-md py-2 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-label text-label-md hover:border-gold-accent">غرف النوم والطعام</button>
+          <button type="button" data-filter="details" class="filter-btn px-gutter-md py-2 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-label text-label-md hover:border-gold-accent">تفاصيل وخامات</button>
+        </div>
+      </section>
+
+      <!-- Gallery Grid -->
+      <section class="max-w-7xl mx-auto px-page-margin md:px-12 pb-16 lg:pb-section">
+        <div id="gallery-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-lg">
+
+          <button type="button" data-category="showroom" data-title="صالة العرض الرئيسية بالرياض" data-src="https://lh3.googleusercontent.com/aida/ALJJyrA8Rrg5-eimwKoUYFby4emH7vFcHeGlmMNtGXYvTZZ0z7XIM8jV0990Rr_qV7ygjXUFguN2ci1ro3KYpwiJ9CPY22Tk11orrFVmylb_2tnYQJT-ios1nX6Zkd8tac4Zlasr2oXdsj-Q7-b72L4o3fTN-rPv2ojI9fBPhzrsyGelZ2Ha7xdLFMUsIVoTP3hVbLzWqW83n2O38AvtLQXagEP-DRHBjqxof-yUZR0KLFegegiwKZSw7WE" class="gallery-item group text-right bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden flex flex-col hover:border-gold-accent transition-colors duration-state-change" data-stitch-original-data-src="bc2fd6b1367211f2===../../images/hero_showroom.jpg">
+            <div class="aspect-[4/3] w-full overflow-hidden bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrA8Rrg5-eimwKoUYFby4emH7vFcHeGlmMNtGXYvTZZ0z7XIM8jV0990Rr_qV7ygjXUFguN2ci1ro3KYpwiJ9CPY22Tk11orrFVmylb_2tnYQJT-ios1nX6Zkd8tac4Zlasr2oXdsj-Q7-b72L4o3fTN-rPv2ojI9fBPhzrsyGelZ2Ha7xdLFMUsIVoTP3hVbLzWqW83n2O38AvtLQXagEP-DRHBjqxof-yUZR0KLFegegiwKZSw7WE" alt="صالة العرض الرئيسية بالرياض" class="w-full h-full object-cover">
+            </div>
+            <div class="p-gutter-md flex items-center justify-between gap-gutter-sm">
+              <span class="font-headline text-title-md text-light-on-surface">صالة العرض الرئيسية</span>
+              <span class="material-symbols-outlined text-title-md text-light-on-surface-variant group-hover:text-light-secondary" aria-hidden="true">open_in_full</span>
+            </div>
+          </button>
+
+          <button type="button" data-category="living" data-title="غرف المعيشة العصرية" data-src="https://lh3.googleusercontent.com/aida/ALJJyrA5pZ_wHxKgjElkANxcfwTD8q1mIwHbH-ZwhPO7RWYa5k9sNLN5P_Hz90sxjrgI-pB5WbvQ8ct6unqlUb_q46jLpcuLXOE3vDWB2phTIkmdYwnTVTGzoMzah3fGSX8wXl478pf0EddqNKprd1VSvGBu7z-5UsMY4pi5trqBDRljfGQFFKiuDchFIw7LbHCGfvISu95wWiSEvHYSpI5xFaeReo6FhiRVH5zhV4toQ_Q4H5yv7LcGPAhdDpg" class="gallery-item group text-right bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden flex flex-col hover:border-gold-accent transition-colors duration-state-change" data-stitch-original-data-src="5bdef4a866436612===../../images/cat_living_room.jpg">
+            <div class="aspect-[4/3] w-full overflow-hidden bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrA5pZ_wHxKgjElkANxcfwTD8q1mIwHbH-ZwhPO7RWYa5k9sNLN5P_Hz90sxjrgI-pB5WbvQ8ct6unqlUb_q46jLpcuLXOE3vDWB2phTIkmdYwnTVTGzoMzah3fGSX8wXl478pf0EddqNKprd1VSvGBu7z-5UsMY4pi5trqBDRljfGQFFKiuDchFIw7LbHCGfvISu95wWiSEvHYSpI5xFaeReo6FhiRVH5zhV4toQ_Q4H5yv7LcGPAhdDpg" alt="غرف المعيشة العصرية" class="w-full h-full object-cover">
+            </div>
+            <div class="p-gutter-md flex items-center justify-between gap-gutter-sm">
+              <span class="font-headline text-title-md text-light-on-surface">غرف المعيشة العصرية</span>
+              <span class="material-symbols-outlined text-title-md text-light-on-surface-variant group-hover:text-light-secondary" aria-hidden="true">open_in_full</span>
+            </div>
+          </button>
+
+          <button type="button" data-category="living" data-title="المجالس العربية" data-src="https://lh3.googleusercontent.com/aida/ALJJyrAxTtmH92jTu5a0wXVi3f_EQ5ekFHrmqYo9SKn3Ny9kG-kk2vg2FtQ-JLrCvcfOOPLBbXxqY3m_VN5BEFVnRbEj5d1gTDgCYzJJoZUWS8GoGlzHa40iByybhs88slsuujL0DOYZuLHNwyUus4qa7Zf8tu8AVC9lRN4w2VhfqsroUu5FMx_u1UIdGV46N-FEo0Dqm53BoXKcSgU0VBE5o3kRhRtrL5TJEh1mhtDL9UhAGYApWIQ" class="gallery-item group text-right bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden flex flex-col hover:border-gold-accent transition-colors duration-state-change" data-stitch-original-data-src="8003817ffd606735===../../images/cat_majlis.jpg">
+            <div class="aspect-[4/3] w-full overflow-hidden bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAxTtmH92jTu5a0wXVi3f_EQ5ekFHrmqYo9SKn3Ny9kG-kk2vg2FtQ-JLrCvcfOOPLBbXxqY3m_VN5BEFVnRbEj5d1gTDgCYzJJoZUWS8GoGlzHa40iByybhs88slsuujL0DOYZuLHNwyUus4qa7Zf8tu8AVC9lRN4w2VhfqsroUu5FMx_u1UIdGV46N-FEo0Dqm53BoXKcSgU0VBE5o3kRhRtrL5TJEh1mhtDL9UhAGYApWIQ" alt="المجالس العربية" class="w-full h-full object-cover">
+            </div>
+            <div class="p-gutter-md flex items-center justify-between gap-gutter-sm">
+              <span class="font-headline text-title-md text-light-on-surface">المجالس العربية</span>
+              <span class="material-symbols-outlined text-title-md text-light-on-surface-variant group-hover:text-light-secondary" aria-hidden="true">open_in_full</span>
+            </div>
+          </button>
+
+          <button type="button" data-category="dining" data-title="غرف النوم الهادئة" data-src="https://lh3.googleusercontent.com/aida/ALJJyrDveDgScZeJWj6A34y4y1CNyzA7INkcYcuAmWYIiykr9Awhd5yqMhO1nIFMAyZaPCipgKuc16nkzIWMKx5Iz8lD8DKYU2KpCSPEbWj4vM5Z5-uy_3W0AjrCdaQ4_Et7XCtu1uk3xMAlF6E0-lkxF7lIaQ_ALTC7HvFpKDbum4MA10cA6ckZ-rZJhJDm2zTLEvq8MfLPZHRGu7B3v4B5LN2T83_lBcx5JYnXHix1uTYgZRZCYzZ4" class="gallery-item group text-right bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden flex flex-col hover:border-gold-accent transition-colors duration-state-change" data-stitch-original-data-src="4456920576ea6e56===../../images/cat_bedroom.jpg">
+            <div class="aspect-[4/3] w-full overflow-hidden bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDveDgScZeJWj6A34y4y1CNyzA7INkcYcuAmWYIiykr9Awhd5yqMhO1nIFMAyZaPCipgKuc16nkzIWMKx5Iz8lD8DKYU2KpCSPEbWj4vM5Z5-uy_3W0AjrCdaQ4_Et7XCtu1uk3xMAlF6E0-lkxF7lIaQ_ALTC7HvFpKDbum4MA10cA6ckZ-rZJhJDm2zTLEvq8MfLPZHRGu7B3v4B5LN2T83_lBcx5JYnXHix1uTYgZRZCYzZ4" alt="غرف النوم الهادئة" class="w-full h-full object-cover">
+            </div>
+            <div class="p-gutter-md flex items-center justify-between gap-gutter-sm">
+              <span class="font-headline text-title-md text-light-on-surface">غرف النوم الهادئة</span>
+              <span class="material-symbols-outlined text-title-md text-light-on-surface-variant group-hover:text-light-secondary" aria-hidden="true">open_in_full</span>
+            </div>
+          </button>
+
+          <button type="button" data-category="dining" data-title="غرف الطعام" data-src="https://lh3.googleusercontent.com/aida/ALJJyrBJRFYR1uvaFAIO026Ov7ti3KIpVvOa538N6KmICtvnpQgbYL6NNT94MSbKK5K381R7jupYJ4TlaIMyFtrwPdJJBI8MOSzW69RQygM16UQygUYGSwfhbQfyftAyhP4jU-tPWeE5E468O8iE7G09vesDXT1OeYn8y44blWAXGtjICa0KGpeF8ys3G-7YvCsUbEAByyndVQFM9Tocg4dl5hkGBaRBijEmC1H-LgpX68HdzsEqI-g" class="gallery-item group text-right bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden flex flex-col hover:border-gold-accent transition-colors duration-state-change" data-stitch-original-data-src="8d2fde77c7d33fb8===../../images/cat_dining.jpg">
+            <div class="aspect-[4/3] w-full overflow-hidden bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBJRFYR1uvaFAIO026Ov7ti3KIpVvOa538N6KmICtvnpQgbYL6NNT94MSbKK5K381R7jupYJ4TlaIMyFtrwPdJJBI8MOSzW69RQygM16UQygUYGSwfhbQfyftAyhP4jU-tPWeE5E468O8iE7G09vesDXT1OeYn8y44blWAXGtjICa0KGpeF8ys3G-7YvCsUbEAByyndVQFM9Tocg4dl5hkGBaRBijEmC1H-LgpX68HdzsEqI-g" alt="غرف الطعام" class="w-full h-full object-cover">
+            </div>
+            <div class="p-gutter-md flex items-center justify-between gap-gutter-sm">
+              <span class="font-headline text-title-md text-light-on-surface">غرف الطعام</span>
+              <span class="material-symbols-outlined text-title-md text-light-on-surface-variant group-hover:text-light-secondary" aria-hidden="true">open_in_full</span>
+            </div>
+          </button>
+
+          <button type="button" data-category="living" data-title="الكنب والأرائك" data-src="https://lh3.googleusercontent.com/aida/ALJJyrABI2SSoJyFa9mO-au1SVKQ8f2hSX1ukGsExpSKldtmXcdImgciReUnfgqVMO9qVv97mVeB7cUlTJgJaQv0X84DS2rPrRu9tQ_5wfPOKETDQ8vZbRs3muYffZF5mLkbUQWZEdp7d5BZYS1UDu880cWMZx5F4Gsz0_nCQ6ftvdjX8irHxfJ7ekMc2tKHQ3NyFGiNvlv7P1jJDDURrydAcBfDdZtR_-qQuU_pIeBMHjnYhkBH" class="gallery-item group text-right bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden flex flex-col hover:border-gold-accent transition-colors duration-state-change" data-stitch-original-data-src="6a22272949ef09b4===../../images/cat_sofas.jpg">
+            <div class="aspect-[4/3] w-full overflow-hidden bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrABI2SSoJyFa9mO-au1SVKQ8f2hSX1ukGsExpSKldtmXcdImgciReUnfgqVMO9qVv97mVeB7cUlTJgJaQv0X84DS2rPrRu9tQ_5wfPOKETDQ8vZbRs3muYffZF5mLkbUQWZEdp7d5BZYS1UDu880cWMZx5F4Gsz0_nCQ6ftvdjX8irHxfJ7ekMc2tKHQ3NyFGiNvlv7P1jJDDURrydAcBfDdZtR_-qQuU_pIeBMHjnYhkBH" alt="الكنب والأرائك" class="w-full h-full object-cover">
+            </div>
+            <div class="p-gutter-md flex items-center justify-between gap-gutter-sm">
+              <span class="font-headline text-title-md text-light-on-surface">الكنب والأرائك</span>
+              <span class="material-symbols-outlined text-title-md text-light-on-surface-variant group-hover:text-light-secondary" aria-hidden="true">open_in_full</span>
+            </div>
+          </button>
+
+          <button type="button" data-category="details" data-title="تفاصيل الخامات والأقمشة" data-src="https://lh3.googleusercontent.com/aida/ALJJyrC2tuZIxvrj8b_2gUXPjjUJyvPI87M8UJ-GfxaPollqEl2iglVZZS6qaM-KhejJYhh7Wao4kZ0v3s1Vj_S9dJT9aOI-cOyX94Mp9a1ES6YuJmjzbmS77fKCOtWL4ZJz1WCY-zNaXuzWvChNtJYwyf2E6pj-ERbXq9Q6y8W1BslyyRcq0ez9m07fI8kGHng1xcBliX7xVze1-d40H-PKfNeQuVw3arMsdCbJRrzSSOKFkS0uiE9rB-kw" class="gallery-item group text-right bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden flex flex-col hover:border-gold-accent transition-colors duration-state-change" data-stitch-original-data-src="618b95a4884e4860===../../images/gallery_detail.jpg">
+            <div class="aspect-[4/3] w-full overflow-hidden bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrC2tuZIxvrj8b_2gUXPjjUJyvPI87M8UJ-GfxaPollqEl2iglVZZS6qaM-KhejJYhh7Wao4kZ0v3s1Vj_S9dJT9aOI-cOyX94Mp9a1ES6YuJmjzbmS77fKCOtWL4ZJz1WCY-zNaXuzWvChNtJYwyf2E6pj-ERbXq9Q6y8W1BslyyRcq0ez9m07fI8kGHng1xcBliX7xVze1-d40H-PKfNeQuVw3arMsdCbJRrzSSOKFkS0uiE9rB-kw" alt="تفاصيل الخامات والأقمشة" class="w-full h-full object-cover">
+            </div>
+            <div class="p-gutter-md flex items-center justify-between gap-gutter-sm">
+              <span class="font-headline text-title-md text-light-on-surface">تفاصيل الخامات والأقمشة</span>
+              <span class="material-symbols-outlined text-title-md text-light-on-surface-variant group-hover:text-light-secondary" aria-hidden="true">open_in_full</span>
+            </div>
+          </button>
+
+          <button type="button" data-category="details" data-title="الطاولات ووحدات التخزين" data-src="https://lh3.googleusercontent.com/aida/ALJJyrCazCK5vwnDdvqiSzNWBWPR3bugHVk_m66HAgTRyYRkwmiBgoYDw9AjvC2CjZSOQw_kIJE634a-GMcqFvEbus_T0FMcpWoRn5mMyljnd6bpj7aj5087ssBJiBEuVbNjXNF0GiN3UjvwLXv-IJLkWqKPdqqwqiNI-zlS3Q8MWtzWQISzRBFntgkgD5TXUFtf_BA8c7RlQixw2ri0RnvAMuJPspKFyTB-DcrxJ36AtVKCDmto8A" class="gallery-item group text-right bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden flex flex-col hover:border-gold-accent transition-colors duration-state-change" data-stitch-original-data-src="c1a333be6b832503===../../images/cat_tables.jpg">
+            <div class="aspect-[4/3] w-full overflow-hidden bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCazCK5vwnDdvqiSzNWBWPR3bugHVk_m66HAgTRyYRkwmiBgoYDw9AjvC2CjZSOQw_kIJE634a-GMcqFvEbus_T0FMcpWoRn5mMyljnd6bpj7aj5087ssBJiBEuVbNjXNF0GiN3UjvwLXv-IJLkWqKPdqqwqiNI-zlS3Q8MWtzWQISzRBFntgkgD5TXUFtf_BA8c7RlQixw2ri0RnvAMuJPspKFyTB-DcrxJ36AtVKCDmto8A" alt="الطاولات ووحدات التخزين" class="w-full h-full object-cover">
+            </div>
+            <div class="p-gutter-md flex items-center justify-between gap-gutter-sm">
+              <span class="font-headline text-title-md text-light-on-surface">الطاولات ووحدات التخزين</span>
+              <span class="material-symbols-outlined text-title-md text-light-on-surface-variant group-hover:text-light-secondary" aria-hidden="true">open_in_full</span>
+            </div>
+          </button>
+
+          <button type="button" data-category="details" data-title="الإكسسوارات المنزلية" data-src="https://lh3.googleusercontent.com/aida/ALJJyrCsT9QwvnweLtQn3usoawU3pvQtVzEmFxrNNhSmxUAELFm2vI0N2c9_eCP6u777me-bseMPclKISenz1YJb5dBIcEgUhl5VphSoizpPiKchHdsBSYrhdSWP0vPmRF9RBhJMiKa_3xsnD8jdyMeuQKU5H5p6t-aj-WTY13PpXfgqLjj-SD9kpg8zW3Fm4wnkF0PX7tXG5hgdZByWbbvwRxJRv1kZwWhirsds8WoPp463WfpOhuD3yk6JLWA" class="gallery-item group text-right bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden flex flex-col hover:border-gold-accent transition-colors duration-state-change" data-stitch-original-data-src="9ac6d8804f56b067===../../images/cat_accessories.jpg">
+            <div class="aspect-[4/3] w-full overflow-hidden bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCsT9QwvnweLtQn3usoawU3pvQtVzEmFxrNNhSmxUAELFm2vI0N2c9_eCP6u777me-bseMPclKISenz1YJb5dBIcEgUhl5VphSoizpPiKchHdsBSYrhdSWP0vPmRF9RBhJMiKa_3xsnD8jdyMeuQKU5H5p6t-aj-WTY13PpXfgqLjj-SD9kpg8zW3Fm4wnkF0PX7tXG5hgdZByWbbvwRxJRv1kZwWhirsds8WoPp463WfpOhuD3yk6JLWA" alt="الإكسسوارات المنزلية" class="w-full h-full object-cover">
+            </div>
+            <div class="p-gutter-md flex items-center justify-between gap-gutter-sm">
+              <span class="font-headline text-title-md text-light-on-surface">الإكسسوارات المنزلية</span>
+              <span class="material-symbols-outlined text-title-md text-light-on-surface-variant group-hover:text-light-secondary" aria-hidden="true">open_in_full</span>
+            </div>
+          </button>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" hidden role="dialog" aria-modal="true" aria-label="عرض الصورة بالحجم الكامل" class="fixed inset-0 z-50 bg-light-primary/90 flex items-center justify-center p-gutter-lg">
+      <div class="max-w-4xl w-full bg-light-surface rounded-lg overflow-hidden border border-light-outline-variant flex flex-col">
+        <div class="p-gutter-md flex items-center justify-between border-b border-light-outline-variant">
+          <h2 id="lightbox-title" class="font-headline text-title-md text-light-on-surface"></h2>
+          <button id="lightbox-close" type="button" aria-label="إغلاق العرض" class="inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+          </button>
+        </div>
+        <div class="bg-light-surface-container">
+          <img id="lightbox-img" src alt class="w-full max-h-[716px] object-contain mx-auto" data-stitch-vh="max-h-[716px]===max-h-[70vh]">
+        </div>
+        <div class="p-gutter-md flex items-center justify-between border-t border-light-outline-variant">
+          <button id="lightbox-prev" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded border border-light-outline-variant bg-light-surface-container-lowest font-label text-label-md text-light-on-surface">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            <span>السابق</span>
+          </button>
+          <button id="lightbox-next" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded border border-light-outline-variant bg-light-surface-container-lowest font-label text-label-md text-light-on-surface">
+            <span>التالي</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-light-surface-container border-t border-light-outline-variant pt-12 pb-24">
+      <div class="max-w-7xl mx-auto px-page-margin md:px-12 grid grid-cols-1 md:grid-cols-12 gap-gutter-xl">
+        <div class="md:col-span-5 flex flex-col gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <div class="w-9 h-9 rounded bg-light-primary text-light-on-primary flex items-center justify-center">
+              <span class="font-headline text-title-md text-gold-accent">R</span>
+            </div>
+            <span class="font-headline text-headline-sm text-light-on-surface" dir="ltr">Royal Touch</span>
+          </div>
+          <p class="font-body text-body-sm text-light-on-surface-variant max-w-sm text-pretty" data-design-text-token="body-sm">معرض متخصص في الأثاث المنزلي والمكتبي والمجالس العربية بمدينة الرياض، المملكة العربية السعودية.</p>
+        </div>
+        <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+          <h3 class="font-headline text-title-md text-light-on-surface mb-gutter-xs" data-design-text-token="title-md">خريطة الموقع</h3>
+          <a href="#about" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary">من نحن</a>
+          <a href="#products" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary">منتجاتنا</a>
+          <a href="#services" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary">خدماتنا</a>
+          <a href="#gallery" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary">معرض الصور</a>
+          <a href="#offers" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary">العروض والمميزات</a>
+          <a href="#faq" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary">الأسئلة الشائعة</a>
+        </div>
+        <div class="md:col-span-4 flex flex-col gap-gutter-sm">
+          <h3 class="font-headline text-title-md text-light-on-surface mb-gutter-xs" data-design-text-token="title-md">بيانات التواصل</h3>
+          <p class="font-body text-body-sm text-light-on-surface-variant">المدينة: الرياض، المملكة العربية السعودية</p>
+          <p class="font-body text-body-sm text-light-on-surface-variant">العنوان التفصيلي: سيُستكمل بعد الاعتماد</p>
+          <p class="font-body text-body-sm text-light-on-surface-variant">الهاتف وواتساب: سيُستكمل بعد الاعتماد</p>
+          <p class="font-body text-body-sm text-light-on-surface-variant">ساعات العمل: سيُستكمل بعد الاعتماد</p>
+        </div>
+      </div>
+      <div class="max-w-7xl mx-auto px-page-margin md:px-12 mt-10 pt-gutter-lg border-t border-light-outline-variant flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+        <p class="font-body text-body-sm text-light-on-surface-variant">© 2026 Royal Touch. جميع الحقوق محفوظة.</p>
+        <div class="flex items-center gap-gutter-md">
+          <a href="#contact" class="font-label text-label-sm text-light-on-surface-variant hover:text-light-primary">Instagram</a>
+          <a href="#contact" class="font-label text-label-sm text-light-on-surface-variant hover:text-light-primary">Snapchat</a>
+          <a href="#contact" class="font-label text-label-sm text-light-on-surface-variant hover:text-light-primary">TikTok</a>
+          <a href="#contact" class="font-label text-label-sm text-light-on-surface-variant hover:text-light-primary">X</a>
+        </div>
+      </div>
+    </footer>
+
+    <a href="#contact" aria-label="تواصل معنا عبر واتساب" class="fixed bottom-6 left-6 z-40 inline-flex items-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-light-secondary text-light-on-secondary border border-light-outline-variant font-label text-label-lg transition-opacity duration-state-change hover:opacity-90">
+      <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+      <span data-design-text-token="label-lg">واتساب</span>
+    </a>
+
+  </div>
+
+  <script>
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    if (mobileMenuBtn && mobileMenu) {
+      mobileMenuBtn.addEventListener('click', () => {
+        const isHidden = mobileMenu.hasAttribute('hidden');
+        if (isHidden) { mobileMenu.removeAttribute('hidden'); mobileMenuBtn.setAttribute('aria-expanded', 'true'); }
+        else { mobileMenu.setAttribute('hidden', ''); mobileMenuBtn.setAttribute('aria-expanded', 'false'); }
+      });
+    }
+
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const galleryItems = Array.from(document.querySelectorAll('.gallery-item'));
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const filter = btn.getAttribute('data-filter');
+        filterBtns.forEach(b => {
+          b.classList.remove('bg-light-primary', 'text-light-on-primary');
+          b.classList.add('bg-light-surface-container-low', 'border', 'border-light-outline-variant', 'text-light-on-surface');
+        });
+        btn.classList.add('bg-light-primary', 'text-light-on-primary');
+        btn.classList.remove('bg-light-surface-container-low', 'border', 'border-light-outline-variant', 'text-light-on-surface');
+        galleryItems.forEach(item => {
+          if (filter === 'all' || item.getAttribute('data-category') === filter) item.removeAttribute('hidden');
+          else item.setAttribute('hidden', '');
+        });
+      });
+    });
+
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightbox-img');
+    const lightboxTitle = document.getElementById('lightbox-title');
+    let currentIdx = 0;
+
+    function openLightbox(idx) {
+      const visible = galleryItems.filter(el => !el.hasAttribute('hidden'));
+      if (!visible.length) return;
+      currentIdx = (idx + visible.length) % visible.length;
+      const item = visible[currentIdx];
+      lightboxImg.src = item.getAttribute('data-src');
+      lightboxImg.alt = item.getAttribute('data-title');
+      lightboxTitle.textContent = item.getAttribute('data-title');
+      lightbox.removeAttribute('hidden');
+    }
+
+    galleryItems.forEach((item) => {
+      item.addEventListener('click', () => {
+        const visible = galleryItems.filter(el => !el.hasAttribute('hidden'));
+        openLightbox(visible.indexOf(item));
+      });
+    });
+
+    document.getElementById('lightbox-close')?.addEventListener('click', () => lightbox.setAttribute('hidden', ''));
+    document.getElementById('lightbox-prev')?.addEventListener('click', () => openLightbox(currentIdx - 1));
+    document.getElementById('lightbox-next')?.addEventListener('click', () => openLightbox(currentIdx + 1));
+  </script>
+
+
+</body></html>
